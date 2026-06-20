@@ -1,7 +1,1 @@
-<html>
-  <head>
-    
-  </head><body>
-    
-  </body>
-</html>
+identifying blood report using their reaction 
